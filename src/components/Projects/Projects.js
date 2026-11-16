@@ -4,7 +4,7 @@ import Particle from "../Particle";
 import ProjectCard from "./ProjectCards";
 import momentImg from "../../Assets/Projects/AI-assistant.png";
 import kubernetesGif from "../../Assets/Projects/kubenetes.gif";
-import chatopsImg from "../../Assets/Projects/chatops.webp";
+import chatopsImg from "../../Assets/Projects/chatops.png";
 
 import "../Home/Home.css";
 import "./Projects.css";
