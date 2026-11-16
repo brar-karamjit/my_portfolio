@@ -2,7 +2,7 @@ import React from "react";
 import { Container } from "react-bootstrap";
 import Particle from "../Particle";
 import ProjectCard from "./ProjectCards";
-import momentImg from "../../Assets/Projects/AI-assistant.png";
+import momentImg from "../../Assets/Projects/momo.png";
 import kubernetesGif from "../../Assets/Projects/kubenetes.gif";
 import chatopsImg from "../../Assets/Projects/chatops.png";
 
