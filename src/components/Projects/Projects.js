@@ -20,13 +20,6 @@ const projects = [
     tags: ["Kubernetes", "Terraform", "Argo CD", "Istio", "Prometheus"],
   },
   {
-    title: "AI-Powered ChatOps Agent",
-    description:
-      "An AI-driven Slack agent built with LangChain to troubleshoot failed Jenkins builds, create GitLab infrastructure merge requests, and streamline Jira workflows.",
-    imgPath: chatopsImg,
-    tags: ["LangChain", "Slack", "Jenkins", "GitLab", "Jira"],
-  },
-  {
     title: "MomentInMotion",
     description:
       "Django application hosted on my own Kubernetes platform and delivered through Argo CD GitOps. Uses location, weather, and generative AI to recommend activities and break decision fatigue.",
@@ -34,6 +27,14 @@ const projects = [
     ghLink: "https://github.com/brar-karamjit/moment_in_motion",
     demoLink: "https://momo.karamjitbrar.com/",
     tags: ["Django", "Kubernetes", "Argo CD", "Gemini"],
+  },
+
+  {
+    title: "AI-Powered ChatOps Agent",
+    description:
+      "An AI-driven Slack agent built with LangChain to troubleshoot failed Jenkins builds, create GitLab infrastructure merge requests, and streamline Jira workflows.",
+    imgPath: chatopsImg,
+    tags: ["LangChain", "Slack", "Jenkins", "GitLab", "Jira"],
   },
 ];
 
