@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" fill="none" role="img" aria-label="Backlit paper-cut shadowbox diorama for Cooking featuring a layered slate and terracotta cooking pot with rising cream steam ribbons, sage herb leaves, and warm golden hearth backlighting">
+  <defs>
+    <radialGradient id="cHearthGlow" cx="50%" cy="62%" r="50%">
+      <stop offset="0%" stop-color="#F5CF86" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#E58468" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#121E33" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#04080F" flood-opacity="0.65"/>
+    </filter>
+    <filter id="cRidge" x="-10%" y="-25%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="-5" stdDeviation="6" flood-color="#04080F" flood-opacity="0.62"/>
+    </filter>
+  </defs>
+
+  <!-- Layer 1: Midnight Indigo Sky + Warm Golden Hearth Glow -->
+  <rect width="640" height="380" fill="#121E33"/>
+  <rect width="640" height="380" fill="url(#cHearthGlow)"/>
+
+  <!-- Pinhole Stars & Warm Kitchen Sparkles -->
+  <g fill="#F5CF86">
+    <circle cx="84" cy="54" r="2"/>
+    <circle cx="152" cy="40" r="1.5" opacity="0.8"/>
+    <circle cx="486" cy="44" r="2"/>
+    <circle cx="554" cy="68" r="1.8"/>
+    <circle cx="116" cy="126" r="1.6" opacity="0.75"/>
+    <circle cx="536" cy="134" r="1.6" opacity="0.75"/>
+    <path d="M180 76 L182.5 82 L189 84.5 L182.5 87 L180 93 L177.5 87 L171 84.5 L177.5 82 Z"/>
+    <path d="M462 78 L464 83 L469 85 L464 87 L462 92 L460 87 L455 85 L460 83 Z"/>
+  </g>
+
+  <!-- Layer 2: Backlit Slate Cloud Arch -->
+  <g filter="url(#cShadow)">
+    <path d="M-20 165 Q65 92 155 128 Q225 78 320 96 Q415 78 485 128 Q575 92 660 165 L660 220 L-20 220 Z" fill="#1C2E47"/>
+  </g>
+
+  <!-- Layer 3: Sculptural Rising Cream-Paper Steam Ribbons -->
+  <g filter="url(#cShadow)">
+    <path d="M256 206 C228 168, 276 138, 248 92 C236 72, 250 52, 266 44 C258 64, 274 86, 286 112 C300 144, 270 174, 282 206 Z" fill="#DDD4C4"/>
+    <path d="M316 196 C296 150, 344 120, 322 68 C314 50, 326 32, 342 26 C334 46, 354 70, 360 98 C368 134, 336 164, 344 196 Z" fill="#EAE2D3"/>
+    <path d="M376 208 C362 172, 404 146, 386 104 C378 88, 390 70, 404 64 C398 82, 412 100, 418 124 C426 156, 396 180, 402 208 Z" fill="#DDD4C4"/>
+  </g>
+
+  <!-- Layer 4: Wooden Spoon & Floating Sage Herb Leaves -->
+  <g filter="url(#cShadow)">
+    <!-- Wooden spoon tucked behind pot -->
+    <path d="M388 184 L436 126" stroke="#C8A068" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="445" cy="115" rx="16" ry="22" transform="rotate(38 445 115)" fill="#D8B37C"/>
+
+    <!-- Sage Herb Sprigs Left & Right -->
+    <path d="M188 214 C168 192, 174 166, 198 158 C212 178, 208 202, 188 214 Z" fill="#93CEB0"/>
+    <path d="M158 232 C136 220, 134 198, 154 188 C170 202, 170 222, 158 232 Z" fill="#7AB89A"/>
+    <path d="M466 218 C486 196, 480 170, 456 162 C442 182, 446 206, 466 218 Z" fill="#93CEB0"/>
+    <path d="M492 238 C514 226, 514 204, 494 194 C478 208, 480 228, 492 238 Z" fill="#7AB89A"/>
+    <!-- Tiny Coral Spice Blossoms -->
+    <circle cx="198" cy="144" r="6" fill="#E58468"/>
+    <circle cx="468" cy="148" r="6" fill="#E58468"/>
+  </g>
+
+  <!-- Layer 5: Centerpiece Sculptural Terracotta & Slate Dutch Oven Pot -->
+  <g transform="translate(320, 242)" filter="url(#cShadow)">
+    <!-- Backlit Hearth Glow Arc Underneath -->
+    <ellipse cx="0" cy="64" rx="126" ry="22" fill="#F5CF86" opacity="0.48"/>
+    <!-- Pot Handles -->
+    <rect x="-132" y="-26" width="28" height="16" rx="8" stroke="#EAE2D3" stroke-width="5" fill="none"/>
+    <rect x="104" y="-26" width="28" height="16" rx="8" stroke="#EAE2D3" stroke-width="5" fill="none"/>
+    <!-- Pot Body (Layered Terracotta Coral Cardstock) -->
+    <path d="M-108 -34 H108 V24 C108 54 84 68 54 68 H-54 C-84 68 -108 54 -108 24 Z" fill="#D57358"/>
+    <!-- Inner Highlight Paper Band -->
+    <path d="M-96 -22 H96 V20 C96 44 76 56 50 56 H-50 C-76 56 -96 44 -96 20 Z" fill="#E58468"/>
+    <!-- Rim Strip -->
+    <rect x="-114" y="-42" width="228" height="16" rx="8" fill="#EAE2D3"/>
+    <!-- Simmering Golden Broth Crescent -->
+    <path d="M-86 -42 C-50 -52, 50 -52, 86 -42 Z" fill="#F5CF86"/>
+  </g>
+
+  <!-- Layer 6: Foreground Dark Navy Paper Table & Botanical Corner Framing -->
+  <g filter="url(#cRidge)" fill="#0B121F">
+    <path d="M-10 318 Q170 296 320 314 T650 308 L650 390 L-10 390 Z"/>
+    <path d="M-10 355 Q95 270 148 355 Z M492 355 Q545 270 650 355 Z" fill="#132135"/>
+  </g>
+</svg>

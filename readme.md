@@ -2,22 +2,21 @@
 
 [![Deploy Portfolio](https://github.com/brar-karamjit/my_portfolio/actions/workflows/deploy-portfolio.yml/badge.svg)](https://github.com/brar-karamjit/my_portfolio/actions/workflows/deploy-portfolio.yml)
 
-Zero-dependency static HTML, CSS, and vanilla JS portfolio styled as an **Engineer's Field Sketchbook** (`https://karamjitbrar.com`), featuring custom hand-drawn crayon illustrations, animated SVG doodles, and a `Hold X` Matrix X-Ray easter egg.
+Zero-dependency static HTML, CSS, and vanilla JS portfolio (`https://karamjitbrar.com`) featuring backlit paper-cut diorama artwork, subtle parallax depth, and a `Hold X` Matrix X-Ray easter egg.
 
 ## Structure
 
 ```text
 src/
 ├── index.html          # Home — Hero, Featured Projects, Technical Toolkit, Certifications, Connect
-├── about.html          # About — Bio, Graduation Polaroid, Animated Hobbies, Experience Timeline
+├── about.html          # About — Bio, Graduation Photo, Hobbies, Experience Timeline
 ├── projects.html       # Projects — Filterable project archive
-├── resume.html         # Resume — Experience snapshot, Highlights, embedded PDF viewer
 ├── 404.html            # Custom 404 page (also redirects legacy /project -> /projects.html)
-├── styles.css          # Sketchbook design system, pastel tokens, pure CSS SVG animations
-├── app.js              # Navbar drawer, typewriter, project filters, scroll reveal, Hold-X Matrix mode
-├── favicon.svg         # Hand-drawn monogram favicon
+├── styles.css          # Paper-cut shadowbox design system and responsive layout
+├── app.js              # Navbar drawer, typewriter, project filters, diorama parallax, Hold-X Matrix mode
+├── favicon.svg         # Minimal K monogram favicon
 ├── CNAME               # Custom domain (karamjitbrar.com)
-└── assets/             # Illustrations, photos, résumé PDF, project previews, tech icons
+└── assets/             # Diorama artwork, photos, project previews, tech icons
 ```
 
 ## Local Preview

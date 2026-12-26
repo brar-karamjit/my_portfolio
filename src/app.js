@@ -254,6 +254,37 @@
     button.addEventListener('touchend', () => setXray(false));
   }
 
+  /* ---- Shadowbox Diorama Subtle Parallax ---- */
+  function initParallax() {
+    if (reducedMotion) return;
+    const stages = Array.from(document.querySelectorAll('[data-diorama-stage]'));
+    if (!stages.length) return;
+
+    stages.forEach((stage) => {
+      const layers = Array.from(stage.querySelectorAll('[data-depth]'));
+      if (!layers.length) return;
+
+      stage.addEventListener('pointermove', (e) => {
+        const rect = stage.getBoundingClientRect();
+        const nx = (e.clientX - rect.left) / rect.width - 0.5;
+        const ny = (e.clientY - rect.top) / rect.height - 0.5;
+
+        layers.forEach((layer) => {
+          const depth = parseFloat(layer.getAttribute('data-depth') || '0');
+          const tx = (-nx * depth * 18).toFixed(2);
+          const ty = (-ny * depth * 12).toFixed(2);
+          layer.style.transform = 'translate3d(' + tx + 'px, ' + ty + 'px, 0)';
+        });
+      });
+
+      stage.addEventListener('pointerleave', () => {
+        layers.forEach((layer) => {
+          layer.style.transform = 'translate3d(0, 0, 0)';
+        });
+      });
+    });
+  }
+
   /* ---- Footer Year ---- */
   function initYear() {
     const el = document.getElementById('footer-year');
@@ -263,6 +294,7 @@
   initNavbar();
   initTypewriter();
   initProjectFilters();
+  initParallax();
   initXray();
   initYear();
 })();
