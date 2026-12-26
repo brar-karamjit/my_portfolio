@@ -1,84 +1,34 @@
-# My Portfolio
+# Karamjit Brar — Portfolio
 
 [![Deploy Portfolio](https://github.com/brar-karamjit/my_portfolio/actions/workflows/deploy-portfolio.yml/badge.svg)](https://github.com/brar-karamjit/my_portfolio/actions/workflows/deploy-portfolio.yml)
 
-<p align="center">
-  <img src="src/Assets/home-main.png" alt="Portfolio hero preview" width="640" />
-</p>
+Zero-dependency static HTML, CSS, and vanilla JS portfolio styled as an **Engineer's Field Sketchbook** (`https://karamjitbrar.com`), featuring custom hand-drawn crayon illustrations, animated SVG doodles, and a `Hold X` Matrix X-Ray easter egg.
 
-> Modern, modular React portfolio that highlights experience, certifications, and projects with polished motion design. ✨
+## Structure
 
-## Quick Links
-| Live Site | Resume | Contact |
-| --- | --- | --- |
-| [Portfolio](https://brar-karamjit.github.io/my_portfolio) | [Download CV](src/Assets/Karamjit_Brar.pdf) | [Connect on LinkedIn](https://www.linkedin.com/in/karamjitbrar/) |
-
-## Highlights
-- Animated landing page with hero particles, social links, and curated tech stack spotlight.
-- Adaptive About section featuring timeline, certifications gallery, and GitHub contribution heatmap.
-- Projects grid with reusable cards, modal deep-dives, and quick filters for faster discovery.
-- React Bootstrap driven design system with themed overrides for consistent, accessible styling.
-
-## Tech Stack at a Glance
-
-**Frameworks & Languages**<br>
-<img src="src/Assets/TechIcons/Python.svg" alt="Python" height="40" />
-<img src="src/Assets/TechIcons/Java.svg" alt="Java" height="40" />
-<img src="src/Assets/TechIcons/bash.svg" alt="Bash" height="40" />
-<img src="src/Assets/TechIcons/powershell.svg" alt="PowerShell" height="40" />
-
-**Platforms & Tooling**<br>
-<img src="src/Assets/TechIcons/Git.svg" alt="Git" height="40" />
-<img src="src/Assets/TechIcons/Docker.svg" alt="Docker" height="40" />
-<img src="src/Assets/TechIcons/Kubernates.svg" alt="Kubernetes" height="40" />
-<img src="src/Assets/TechIcons/AWS.svg" alt="AWS" height="40" />
-<img src="src/Assets/TechIcons/terraform.svg" alt="Terraform" height="40" />
-<img src="src/Assets/TechIcons/jenkins.svg" alt="Jenkins" height="40" />
-<img src="src/Assets/TechIcons/ansible.svg" alt="Ansible" height="40" />
-<img src="src/Assets/TechIcons/prometheus.svg" alt="Prometheus" height="40" />
-<img src="src/Assets/TechIcons/gcp.svg" alt="Google Cloud" height="40" />
-
-
-## Getting Started
-1. `npm install` – install dependencies.
-2. `npm start` – run the development server at `http://localhost:3000`.
-3. `npm run build` – create a production build in the `build/` directory.
-
-### Optional Local Preview Checklist
-- `npm run build` – confirm the production bundle succeeds locally.
-- `npx serve build` – serve the static build to validate routing and asset loading before publishing.
-
-## Project Structure
-```
+```text
 src/
-	components/
-		Home/        # Landing page hero plus tech stack sections
-		About/       # Timeline, certifications, and GitHub widgets
-		Projects/    # Project cards and filters
-		Animations/  # Visualization playgrounds
-	Assets/        # Images, PDFs, and SVG icons used across the site
+├── index.html          # Home — Hero, Featured Projects, Technical Toolkit, Certifications, Connect
+├── about.html          # About — Bio, Graduation Polaroid, Animated Hobbies, Experience Timeline
+├── projects.html       # Projects — Filterable project archive
+├── resume.html         # Resume — Experience snapshot, Highlights, embedded PDF viewer
+├── 404.html            # Custom 404 page (also redirects legacy /project -> /projects.html)
+├── styles.css          # Sketchbook design system, pastel tokens, pure CSS SVG animations
+├── app.js              # Navbar drawer, typewriter, project filters, scroll reveal, Hold-X Matrix mode
+├── favicon.svg         # Hand-drawn monogram favicon
+├── CNAME               # Custom domain (karamjitbrar.com)
+└── assets/             # Illustrations, photos, résumé PDF, project previews, tech icons
 ```
 
-## Deployment Notes
-- Update assets in `src/Assets` and component copy before building for production.
-- Review links for GitHub, LinkedIn, and resumes to ensure they reflect current destinations.
+## Local Preview
 
-## GitHub Pages Deployment
+Open `src/index.html` directly in your browser, or run a local static server:
 
-<details>
-  <summary>How the automated deployment works</summary>
+```bash
+python3 -m http.server 8080 --directory src
+# Open http://localhost:8080
+```
 
-  1. Push or merge to the `main` branch – the `Deploy Portfolio` workflow builds the React app and publishes it to GitHub Pages.
-  2. The first time you deploy, open **Settings → Pages** in your repository, choose **GitHub Actions** as the source, and save.
-  3. Visit `https://brar-karamjit.github.io/my_portfolio` once the workflow finishes. Allow a minute for cache invalidation.
+## Deployment
 
-</details>
-
-## GitHub Actions Workflow
-- Workflow file: `.github/workflows/deploy-portfolio.yml`.
-- Trigger: runs on every push to `main` so the live site mirrors the default branch.
-- Build stage: checks out the repo, caches npm dependencies, runs `npm ci`, and generates the production bundle with `npm run build`.
-- Deploy stage: uploads the production `build/` directory as a Pages artifact and publishes it with `actions/deploy-pages`.
-- Troubleshooting: open the latest run in the **Actions** tab to inspect build output or rerun a failed job.
-
-
+Pushing to `main` triggers `.github/workflows/deploy-portfolio.yml`, which publishes `src/` directly to GitHub Pages with no build step required.

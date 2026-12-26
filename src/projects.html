@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FBF8F1">
+  <title>Projects — Karamjit Brar</title>
+  <meta name="description" content="Selected projects by Karamjit Brar — Kubernetes GitOps Platform, MomentInMotion, and AI-Powered ChatOps Agent.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="sketch-navbar" id="site-navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="sketch-brand">
+        <img src="favicon.svg" alt="" width="36" height="36" class="navbar-sketch-mark">
+        <span class="sketch-brand-text">
+          <strong>Karamjit Brar</strong>
+          <small>field sketchbook</small>
+        </span>
+      </a>
+
+      <nav class="sketch-nav-list" aria-label="Primary navigation">
+        <a href="index.html" class="sketch-nav-link">Home</a>
+        <a href="about.html" class="sketch-nav-link">About</a>
+        <a href="projects.html" class="sketch-nav-link" aria-current="page">Projects</a>
+        <a href="resume.html" class="sketch-nav-link">Resume</a>
+        <a href="https://k8s.karamjitbrar.com" target="_blank" rel="noopener noreferrer" class="sketch-nav-link sketch-nav-k8s">K8 Lab ↗</a>
+      </nav>
+
+      <button type="button" class="sketch-menu-btn" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="index.html" class="sketch-nav-link">Home</a>
+        <a href="about.html" class="sketch-nav-link">About</a>
+        <a href="projects.html" class="sketch-nav-link" aria-current="page">Projects</a>
+        <a href="resume.html" class="sketch-nav-link">Resume</a>
+        <a href="https://k8s.karamjitbrar.com" target="_blank" rel="noopener noreferrer" class="sketch-nav-link sketch-nav-k8s">K8 Lab ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="projects-hero" aria-labelledby="projects-title">
+      <div class="container" style="position: relative;">
+        <svg class="projects-doodle-cloud anim-cloud" width="76" height="60" viewBox="0 0 92 72" fill="none" aria-hidden="true">
+          <path d="M24 44 H68 C76 44 82 38 82 31 C82 24 76 19 69 19 C67 11 59 6 50 6 C40 6 32 12 30 21 C21 21 14 27 14 34 C14 40 18 44 24 44 Z" fill="#DCF5E7" stroke="#1F1D1A" stroke-width="2.3" stroke-linejoin="round"/>
+          <path d="M38 44 V50 M56 44 V50" stroke="#1F1D1A" stroke-width="1.8" stroke-linecap="round"/>
+          <rect x="32" y="50" width="30" height="16" rx="4" fill="#FEF3C7" stroke="#1F1D1A" stroke-width="2.2"/>
+          <path d="M39 54 V62 M47 54 V62 M55 54 V62" stroke="#E97254" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+
+        <div class="eyebrow-row">
+          <span class="section-eyebrow">Project Archive</span>
+          <svg class="anim-star" width="22" height="22" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M18 3 L21.6 13.8 L33 17.5 L21.8 21.6 L18 33 L14.2 21.6 L3 17.5 L14.4 13.8 Z" fill="#F5C352" stroke="#1F1D1A" stroke-width="2.1" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <h1 class="page-title" id="projects-title">Things I've built &amp; tinkered with</h1>
+        <p class="page-lead">
+          From self-hosted Kubernetes clusters and GitOps pipelines to AI ChatOps bots and full-stack web apps.
+        </p>
+
+        <div class="projects-filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="projects-filter-pill is-active" data-project-filter="all" aria-pressed="true">All builds</button>
+          <button type="button" class="projects-filter-pill" data-project-filter="platform" aria-pressed="false">Kubernetes &amp; GitOps</button>
+          <button type="button" class="projects-filter-pill" data-project-filter="apps" aria-pressed="false">Web Apps</button>
+          <button type="button" class="projects-filter-pill" data-project-filter="ai" aria-pressed="false">AI &amp; ChatOps</button>
+        </div>
+
+        <p class="projects-count" id="projects-count" role="status" aria-live="polite">Showing 3 of 3 projects</p>
+      </div>
+    </section>
+
+    <section class="projects-grid-section" aria-label="Project list">
+      <div class="container">
+        <div class="cards-grid-3">
+          <article class="project-card project-card-sky" data-project-category="platform">
+            <div class="project-card-media">
+              <img src="assets/Projects/kubenetes.gif" alt="Kubernetes GitOps Platform preview" loading="lazy">
+            </div>
+            <div class="project-card-content">
+              <span class="sketch-note project-card-note">OCI k3s &middot; Argo CD</span>
+              <h2 class="project-card-title">Kubernetes GitOps Platform</h2>
+              <p class="project-card-description">
+                Three-node k3s cluster on Oracle Cloud, provisioned with Terraform and operated entirely through GitOps. Argo CD syncs the platform stack — Istio, cert-manager, External Secrets, Prometheus and Grafana — and the applications it hosts, including MomentInMotion.
+              </p>
+              <ul class="tag-list" aria-label="Kubernetes GitOps Platform tech stack">
+                <li class="tag-pill">Kubernetes</li>
+                <li class="tag-pill">Terraform</li>
+                <li class="tag-pill">Argo CD</li>
+                <li class="tag-pill">Istio</li>
+                <li class="tag-pill">Prometheus</li>
+              </ul>
+              <div class="card-actions">
+                <a href="https://github.com/brar-karamjit/devops_tools" target="_blank" rel="noopener noreferrer" class="sketch-btn sketch-btn-sm sketch-btn-primary">GitHub ↗</a>
+                <a href="https://k8s.karamjitbrar.com/" target="_blank" rel="noopener noreferrer" class="sketch-btn sketch-btn-sm sketch-btn-paper">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card-peach" data-project-category="apps">
+            <div class="project-card-media">
+              <img src="assets/Projects/momo.png" alt="MomentInMotion web application preview" loading="lazy">
+            </div>
+            <div class="project-card-content">
+              <span class="sketch-note project-card-note">Django + Gemini AI</span>
+              <h2 class="project-card-title">MomentInMotion</h2>
+              <p class="project-card-description">
+                Django application hosted on my own Kubernetes platform and delivered through Argo CD GitOps. Uses location, weather, and generative AI to recommend activities and break decision fatigue.
+              </p>
+              <ul class="tag-list" aria-label="MomentInMotion tech stack">
+                <li class="tag-pill">Django</li>
+                <li class="tag-pill">Kubernetes</li>
+                <li class="tag-pill">Argo CD</li>
+                <li class="tag-pill">Gemini</li>
+              </ul>
+              <div class="card-actions">
+                <a href="https://github.com/brar-karamjit/moment_in_motion" target="_blank" rel="noopener noreferrer" class="sketch-btn sketch-btn-sm sketch-btn-primary">GitHub ↗</a>
+                <a href="https://momo.karamjitbrar.com/" target="_blank" rel="noopener noreferrer" class="sketch-btn sketch-btn-sm sketch-btn-paper">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card-lavender" data-project-category="ai">
+            <div class="project-card-media">
+              <img src="assets/Projects/chatops.png" alt="AI-Powered ChatOps Agent workflow preview" loading="lazy">
+            </div>
+            <div class="project-card-content">
+              <span class="sketch-note project-card-note">LangChain + Slack</span>
+              <h2 class="project-card-title">AI-Powered ChatOps Agent</h2>
+              <p class="project-card-description">
+                An AI-driven Slack agent built with LangChain to troubleshoot failed Jenkins builds, create GitLab infrastructure merge requests, and streamline Jira workflows.
+              </p>
+              <ul class="tag-list" aria-label="AI-Powered ChatOps Agent tech stack">
+                <li class="tag-pill">LangChain</li>
+                <li class="tag-pill">Slack</li>
+                <li class="tag-pill">Jenkins</li>
+                <li class="tag-pill">GitLab</li>
+                <li class="tag-pill">Jira</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sketch-footer">
+    <div class="container sketch-footer-inner">
+      <div class="sketch-footer-brand">
+        <strong>Karamjit Brar</strong>
+        <span class="sketch-footer-note">Hand-crafted in Toronto &middot; &copy; <span id="footer-year">2026</span></span>
+      </div>
+      <nav class="sketch-footer-links" aria-label="Footer social links">
+        <a href="https://github.com/brar-karamjit" target="_blank" rel="noopener noreferrer" class="sketch-footer-pill">GitHub</a>
+        <a href="https://www.linkedin.com/in/karamjitbrar/" target="_blank" rel="noopener noreferrer" class="sketch-footer-pill">LinkedIn</a>
+        <a href="mailto:br.kramjit@gmail.com" class="sketch-footer-pill">Email</a>
+        <a href="https://k8s.karamjitbrar.com" target="_blank" rel="noopener noreferrer" class="sketch-footer-pill sketch-footer-pill-sky">k8s Lab ↗</a>
+      </nav>
+    </div>
+  </footer>
+
+  <canvas id="xray-canvas" class="xray-canvas" aria-hidden="true"></canvas>
+  <button type="button" id="xray-button" class="xray-button" title="Hold X key or press and hold">X-RAY (Hold X)</button>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

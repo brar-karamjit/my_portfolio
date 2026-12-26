@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FBF8F1">
+  <title>Resume — Karamjit Brar</title>
+  <meta name="description" content="Résumé and experience snapshot of Karamjit Brar — Platform Engineer building Kubernetes, Terraform, and hybrid cloud infrastructure.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="sketch-navbar" id="site-navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="sketch-brand">
+        <img src="favicon.svg" alt="" width="36" height="36" class="navbar-sketch-mark">
+        <span class="sketch-brand-text">
+          <strong>Karamjit Brar</strong>
+          <small>field sketchbook</small>
+        </span>
+      </a>
+
+      <nav class="sketch-nav-list" aria-label="Primary navigation">
+        <a href="index.html" class="sketch-nav-link">Home</a>
+        <a href="about.html" class="sketch-nav-link">About</a>
+        <a href="projects.html" class="sketch-nav-link">Projects</a>
+        <a href="resume.html" class="sketch-nav-link" aria-current="page">Resume</a>
+        <a href="https://k8s.karamjitbrar.com" target="_blank" rel="noopener noreferrer" class="sketch-nav-link sketch-nav-k8s">K8 Lab ↗</a>
+      </nav>
+
+      <button type="button" class="sketch-menu-btn" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="index.html" class="sketch-nav-link">Home</a>
+        <a href="about.html" class="sketch-nav-link">About</a>
+        <a href="projects.html" class="sketch-nav-link">Projects</a>
+        <a href="resume.html" class="sketch-nav-link" aria-current="page">Resume</a>
+        <a href="https://k8s.karamjitbrar.com" target="_blank" rel="noopener noreferrer" class="sketch-nav-link sketch-nav-k8s">K8 Lab ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="resume-hero-grid">
+          <div>
+            <div class="eyebrow-row">
+              <span class="section-eyebrow">Résumé</span>
+              <svg class="anim-star" width="22" height="22" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <path d="M18 3 L21.6 13.8 L33 17.5 L21.8 21.6 L18 33 L14.2 21.6 L3 17.5 L14.4 13.8 Z" fill="#F39B7F" stroke="#1F1D1A" stroke-width="2.1" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h1 class="page-title" id="resume-title">Experience snapshot</h1>
+            <p class="page-lead">
+              Platform engineer building Kubernetes infrastructure, delivery pipelines, and
+              observability across AWS, GCP, and on-prem vSphere.
+            </p>
+            <div class="resume-actions">
+              <a href="assets/Karamjit_Brar.pdf" download="Karamjit_Brar_Resume.pdf" class="sketch-btn sketch-btn-primary">Download CV &darr;</a>
+              <a href="assets/Karamjit_Brar.pdf" target="_blank" rel="noopener noreferrer" class="sketch-btn sketch-btn-paper">Open in new tab ↗</a>
+            </div>
+          </div>
+
+          <aside class="resume-highlights-note" aria-label="Career highlights">
+            <span class="washi-tape washi-tape-sage resume-note-tape" aria-hidden="true"></span>
+            <p class="sketch-note resume-highlights-heading">Quick highlights</p>
+            <ul class="resume-highlights-list">
+              <li>Platform Engineer at Questrade — Kubernetes, Terraform, CI/CD across AWS, GCP, and vSphere</li>
+              <li>Self-service platforms with guardrails: VM provisioning time down 90%, DNS provisioning from 2 days to minutes</li>
+              <li>High-availability Prometheus, Thanos, and Grafana on hybrid EKS, deployed through Argo CD GitOps</li>
+              <li>AWS WorkSpaces cost optimization — $6,000/month saved</li>
+              <li>CKA, AWS Solutions Architect &amp; Developer Associate; 3-node GitOps homelab on Oracle Cloud</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume-preview-section" aria-label="Embedded résumé PDF">
+      <div class="container">
+        <div class="resume-pdf-frame">
+          <object
+            data="assets/Karamjit_Brar.pdf#view=FitH"
+            type="application/pdf"
+            class="resume-pdf-embed"
+            aria-label="Karamjit Brar Resume PDF"
+          >
+            <div class="resume-pdf-fallback">
+              <p class="sketch-note">Inline PDF preview isn't supported in this browser.</p>
+              <p>Open or download the full résumé PDF directly:</p>
+              <a href="assets/Karamjit_Brar.pdf" target="_blank" rel="noopener noreferrer" class="sketch-btn sketch-btn-primary">Open Resume PDF ↗</a>
+            </div>
+          </object>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sketch-footer">
+    <div class="container sketch-footer-inner">
+      <div class="sketch-footer-brand">
+        <strong>Karamjit Brar</strong>
+        <span class="sketch-footer-note">Hand-crafted in Toronto &middot; &copy; <span id="footer-year">2026</span></span>
+      </div>
+      <nav class="sketch-footer-links" aria-label="Footer social links">
+        <a href="https://github.com/brar-karamjit" target="_blank" rel="noopener noreferrer" class="sketch-footer-pill">GitHub</a>
+        <a href="https://www.linkedin.com/in/karamjitbrar/" target="_blank" rel="noopener noreferrer" class="sketch-footer-pill">LinkedIn</a>
+        <a href="mailto:br.kramjit@gmail.com" class="sketch-footer-pill">Email</a>
+        <a href="https://k8s.karamjitbrar.com" target="_blank" rel="noopener noreferrer" class="sketch-footer-pill sketch-footer-pill-sky">k8s Lab ↗</a>
+      </nav>
+    </div>
+  </footer>
+
+  <canvas id="xray-canvas" class="xray-canvas" aria-hidden="true"></canvas>
+  <button type="button" id="xray-button" class="xray-button" title="Hold X key or press and hold">X-RAY (Hold X)</button>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
