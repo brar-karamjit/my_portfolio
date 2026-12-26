@@ -176,84 +176,6 @@
     apply(false);
   }
 
-  /* ---- Hold-X Matrix X-Ray Easter Egg ---- */
-  function initXray() {
-    const canvas = document.getElementById('xray-canvas');
-    const button = document.getElementById('xray-button');
-    if (!canvas || !button) return;
-
-    let active = false;
-    let timer = null;
-    let drops = [];
-    const ctx = canvas.getContext('2d');
-
-    function resize() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-      const cols = Math.floor(canvas.width / 20);
-      drops = Array.from({ length: cols }, () => Math.random() * -80);
-    }
-
-    function draw() {
-      ctx.globalCompositeOperation = 'destination-out';
-      ctx.fillStyle = 'rgba(0, 0, 0, 0.06)';
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-      ctx.globalCompositeOperation = 'source-over';
-      ctx.fillStyle = 'rgba(0, 255, 0, 0.42)';
-      ctx.font = '15px monospace';
-
-      for (let i = 0; i < drops.length; i += 1) {
-        const char = Math.random() > 0.5 ? '1' : '0';
-        ctx.fillText(char, i * 20, drops[i] * 20);
-        if (drops[i] * 20 > canvas.height && Math.random() > 0.975) {
-          drops[i] = 0;
-        }
-        drops[i] += 1;
-      }
-    }
-
-    function setXray(next) {
-      if (active === next) return;
-      active = next;
-      document.body.classList.toggle('xray-active', active);
-      document.documentElement.classList.toggle('xray-active', active);
-
-      if (active) {
-        resize();
-        timer = window.setInterval(draw, 35);
-      } else {
-        window.clearInterval(timer);
-        timer = null;
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-      }
-    }
-
-    window.addEventListener('resize', () => {
-      if (active) resize();
-    });
-
-    document.addEventListener('keydown', (e) => {
-      const tag = (e.target && e.target.tagName) || '';
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || (e.target && e.target.isContentEditable)) return;
-      if ((e.key && e.key.toLowerCase() === 'x') || e.code === 'KeyX') {
-        setXray(true);
-      }
-    });
-
-    document.addEventListener('keyup', (e) => {
-      if ((e.key && e.key.toLowerCase() === 'x') || e.code === 'KeyX') {
-        setXray(false);
-      }
-    });
-
-    button.addEventListener('mousedown', () => setXray(true));
-    button.addEventListener('mouseup', () => setXray(false));
-    button.addEventListener('mouseleave', () => setXray(false));
-    button.addEventListener('touchstart', () => setXray(true), { passive: true });
-    button.addEventListener('touchend', () => setXray(false));
-  }
-
   /* ---- Shadowbox Diorama Subtle Parallax ---- */
   function initParallax() {
     if (reducedMotion) return;
@@ -295,6 +217,5 @@
   initTypewriter();
   initProjectFilters();
   initParallax();
-  initXray();
   initYear();
 })();

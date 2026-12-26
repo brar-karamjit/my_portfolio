@@ -2,7 +2,7 @@
 
 [![Deploy Portfolio](https://github.com/brar-karamjit/my_portfolio/actions/workflows/deploy-portfolio.yml/badge.svg)](https://github.com/brar-karamjit/my_portfolio/actions/workflows/deploy-portfolio.yml)
 
-Zero-dependency static HTML, CSS, and vanilla JS portfolio (`https://karamjitbrar.com`) featuring backlit paper-cut diorama artwork, subtle parallax depth, and a `Hold X` Matrix X-Ray easter egg.
+Zero-dependency static HTML, CSS, and vanilla JS portfolio (`https://karamjitbrar.com`) featuring backlit paper-cut diorama artwork and subtle parallax depth.
 
 ## Structure
 
