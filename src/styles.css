@@ -93,11 +93,11 @@ body {
   font-size: 1rem;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
-  overflow-x: clip;
 }
 
 main {
   flex: 1 0 auto;
+  overflow-x: clip;
 }
 
 img {
@@ -330,18 +330,6 @@ button:focus-visible,
 .wavy-divider svg {
   width: min(26rem, 72%);
   height: 16px;
-}
-
-/* Scroll Reveal */
-.reveal {
-  opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 0.55s ease, transform 0.55s ease;
-}
-
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
 }
 
 /* ==========================================================================
@@ -758,7 +746,7 @@ button:focus-visible,
 }
 
 .sketch-section {
-  padding: 3.25rem 0;
+  padding: 2.5rem 0;
 }
 
 /* Featured Projects Grid */
@@ -1862,7 +1850,6 @@ body.xray-active .xray-button {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;

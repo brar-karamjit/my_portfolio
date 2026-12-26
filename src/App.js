@@ -176,31 +176,6 @@
     apply(false);
   }
 
-  /* ---- Scroll Reveal ---- */
-  function initReveal() {
-    const targets = Array.from(document.querySelectorAll('.reveal'));
-    if (!targets.length) return;
-
-    if (reducedMotion || typeof IntersectionObserver !== 'function') {
-      targets.forEach((t) => t.classList.add('is-visible'));
-      return;
-    }
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
-
-    targets.forEach((t) => observer.observe(t));
-  }
-
   /* ---- Hold-X Matrix X-Ray Easter Egg ---- */
   function initXray() {
     const canvas = document.getElementById('xray-canvas');
@@ -288,7 +263,6 @@
   initNavbar();
   initTypewriter();
   initProjectFilters();
-  initReveal();
   initXray();
   initYear();
 })();
