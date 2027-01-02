@@ -38,7 +38,7 @@ The site is styled like a **backlit multi-layer handmade cotton-paper shadowbox 
 - **Layered paper depth:** Cards use a top highlight bevel (`inset 0 1px 0 rgba(255, 245, 224, 0.14)`), dimensional cutout shadows (`--shadow-cutout-md`), and a recessed paper sheet behind featured cards (`.papercut-card::before`).
 - **Scalloped horizon dividers:** Transition between alternating dark bands (`--theater-wall` ↔ `--paper-layer-1`) using `.papercut-divider` curved paper-ridge SVGs rather than flat rules.
 - **Paper-backed logos:** Always place colorful/dark-ink tech SVGs, certification badges, and company logos inside `--paper-cream` (`#f4eee2`) backing tiles/medallions so they stay crisp against dark cardstock.
-- **Top-left brand:** Keep the navbar brand clean and theme-agnostic — blue Kubernetes helm mark (`src/favicon.svg`) + **Karamjit Brar** only (no theme subtitles).
+- **Top-left brand:** Keep the navbar brand clean and theme-agnostic — minimal `K` monogram (`src/favicon.svg`) + **Karamjit Brar** only (no theme subtitles).
 - **No `opacity: 0` scroll hiding:** Never hide main sections at `opacity: 0` by default waiting on scroll observers; content must be immediately visible.
 
 ---
