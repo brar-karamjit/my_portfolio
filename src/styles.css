@@ -619,9 +619,10 @@ button:focus-visible,
 
 .diorama-art-img {
   position: absolute;
-  inset: -4%;
-  width: 108%;
-  height: 108%;
+  inset: -3%;
+  width: 106%;
+  max-width: none;
+  height: 106%;
   object-fit: cover;
   will-change: transform;
   transition: transform 0.2s ease-out;

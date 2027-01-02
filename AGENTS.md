@@ -38,7 +38,7 @@ The site is styled like a **backlit multi-layer handmade cotton-paper shadowbox 
 - **Layered paper depth:** Cards use a top highlight bevel (`inset 0 1px 0 rgba(255, 245, 224, 0.14)`), dimensional cutout shadows (`--shadow-cutout-md`), and a recessed paper sheet behind featured cards (`.papercut-card::before`).
 - **Scalloped horizon dividers:** Transition between alternating dark bands (`--theater-wall` ↔ `--paper-layer-1`) using `.papercut-divider` curved paper-ridge SVGs rather than flat rules.
 - **Paper-backed logos:** Always place colorful/dark-ink tech SVGs, certification badges, and company logos inside `--paper-cream` (`#f4eee2`) backing tiles/medallions so they stay crisp against dark cardstock.
-- **Top-left brand:** Keep the navbar brand clean and theme-agnostic — minimal `K` monogram (`src/favicon.svg`) + **Karamjit Brar** only (no theme subtitles).
+- **Top-left brand:** Keep the navbar brand clean and theme-agnostic — blue Kubernetes helm mark (`src/favicon.svg`) + **Karamjit Brar** only (no theme subtitles).
 - **No `opacity: 0` scroll hiding:** Never hide main sections at `opacity: 0` by default waiting on scroll observers; content must be immediately visible.
 
 ---
@@ -51,7 +51,7 @@ All hero dioramas, spot illustrations, and project thumbnails should share the e
 - **Palette:** Midnight Prussian indigo sky (`#121E33`), layered dusty-slate & teal cardstock (`#1A2F4A`, `#253B57`), warm cream paper (`#DDD4C4`), warm golden-ivory backlighting (`#F5CF86`), accented selectively with misty sage (`#93CEB0`), moonlight sky (`#99C4E8`), and coral terracotta (`#E58468`).
 - **Hard rules:** **Zero text, zero letters, zero neon cyber lasers, zero glossy 3D plastic.** Use landscape `16:9` aspect ratio (`object-fit: cover` in `16:10` card frames).
 - **Existing artworks:**
-  - `src/assets/sketch-hero.jpg` — Observatory hilltop & floating cloud containers diorama (interactive pointer parallax stage)
+  - `src/assets/hero-viaduct-express.svg` — Grand Kubernetes Viaduct & DevOps Express hero illustration (interactive pointer parallax stage)
   - `src/assets/sketch-connect.jpg` — Framed paper airplane & coral envelope shadowbox
   - `src/assets/Projects/k8s-platform.jpg` — Kubernetes GitOps Platform shadowbox
   - `src/assets/Projects/momo-diorama.jpg` — MomentInMotion shadowbox
