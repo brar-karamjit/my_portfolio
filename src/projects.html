@@ -54,28 +54,19 @@
         <p class="page-lead">
           From self-hosted Kubernetes clusters and GitOps pipelines to AI ChatOps bots and full-stack web apps.
         </p>
-
-        <div class="projects-filter-bar" role="group" aria-label="Filter projects by category">
-          <button type="button" class="projects-filter-pill is-active" data-project-filter="all" aria-pressed="true">All builds</button>
-          <button type="button" class="projects-filter-pill" data-project-filter="platform" aria-pressed="false">Kubernetes &amp; GitOps</button>
-          <button type="button" class="projects-filter-pill" data-project-filter="apps" aria-pressed="false">Web Apps</button>
-          <button type="button" class="projects-filter-pill" data-project-filter="ai" aria-pressed="false">AI &amp; ChatOps</button>
-        </div>
-
-        <p class="projects-count" id="projects-count" role="status" aria-live="polite">Showing 3 of 3 projects</p>
       </div>
 
-      <div class="papercut-divider" style="margin-top: 2rem;" aria-hidden="true">
-        <svg viewBox="0 0 1440 60" preserveAspectRatio="none" fill="none">
-          <path d="M0 32 Q320 6 640 34 T1440 22 L1440 60 L0 60 Z" fill="#0B111C"/>
+      <div class="papercut-divider projects-hero-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 48" preserveAspectRatio="none" fill="none">
+          <path d="M0 24 Q320 4 640 28 T1440 16 L1440 48 L0 48 Z" fill="#0B111C"/>
         </svg>
       </div>
     </section>
 
-    <section class="theater-band theater-band-deep" style="padding-bottom: 4.5rem;" aria-label="Project list">
+    <section class="theater-band theater-band-deep projects-grid-band" aria-label="Project list">
       <div class="container">
         <div class="cards-grid-3">
-          <article class="project-card card-accent-sky" data-project-category="platform">
+          <article class="project-card card-accent-sky">
             <div class="project-card-media">
               <img src="assets/Projects/k8s-platform.jpg" alt="Backlit paper-cut shadowbox diorama for Kubernetes GitOps Platform featuring a central cream-paper helm wheel orbited by three hexagonal node medallions in sky, sage, and coral paper" loading="lazy">
             </div>
@@ -99,7 +90,7 @@
             </div>
           </article>
 
-          <article class="project-card card-accent-coral" data-project-category="apps">
+          <article class="project-card card-accent-coral">
             <div class="project-card-media">
               <img src="assets/Projects/momo-diorama.jpg" alt="Backlit paper-cut shadowbox diorama for MomentInMotion featuring a coral-and-ivory compass rose with a golden needle, layered clouds with paper raindrops, glowing crescent moon, and tiny illuminated city rooftops" loading="lazy">
             </div>
@@ -122,7 +113,7 @@
             </div>
           </article>
 
-          <article class="project-card card-accent-gold" data-project-category="ai">
+          <article class="project-card card-accent-gold">
             <div class="project-card-media">
               <img src="assets/Projects/orion.jpg" alt="Backlit paper-cut shadowbox artwork for Orion featuring the Orion constellation, a watchful paper-cut owl agent, and three hexagonal Kubernetes node medallions" loading="lazy">
             </div>

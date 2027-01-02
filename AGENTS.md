@@ -66,7 +66,7 @@ All hero dioramas, spot illustrations, and project thumbnails should share the e
 - **Active pages:** `src/index.html`, `src/about.html`, `src/projects.html`, `src/404.html` (no Resume page).
 - **WCAG 2.2 AA:**
   - Maintain `>= 4.5:1` contrast for all normal text and `>= 3:1` for UI controls.
-  - Keep the skip-to-content link, semantic landmarks (`header`, `nav`, `main`, `footer`), single `<h1>` per page, no skipped heading levels, `aria-pressed` on filter pills, `aria-expanded` on mobile menu, and `prefers-reduced-motion` support (disables parallax and CSS animations).
+  - Keep the skip-to-content link, semantic landmarks (`header`, `nav`, `main`, `footer`), single `<h1>` per page, no skipped heading levels, `aria-expanded` on mobile menu, and `prefers-reduced-motion` support (disables parallax and CSS animations).
   - Never nest interactive elements (`<button>` inside `<a>`).
 - **macOS → Linux (GitHub Pages) case sensitivity:** Always keep filenames and HTML references strictly lowercase (`src/assets/`, `src/app.js`, etc.) and verify new or renamed files against `git ls-files src/` so nothing 404s on case-sensitive Linux GitHub Pages.
 - **Local preview:** `python3 -m http.server 8080 --directory src`

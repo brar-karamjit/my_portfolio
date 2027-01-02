@@ -123,59 +123,6 @@
     window.setTimeout(tick, 1600);
   }
 
-  /* ---- Projects Category Filter & URL State ---- */
-  function initProjectFilters() {
-    const buttons = Array.from(document.querySelectorAll('[data-project-filter]'));
-    const cards = Array.from(document.querySelectorAll('[data-project-category]'));
-    const countEl = document.getElementById('projects-count');
-    if (!buttons.length || !cards.length) return;
-
-    const valid = new Set(buttons.map((b) => b.getAttribute('data-project-filter')));
-    let active = 'all';
-
-    try {
-      const param = new URLSearchParams(window.location.search).get('category');
-      if (param && valid.has(param)) active = param;
-    } catch (e) {}
-
-    function apply(syncUrl) {
-      let visible = 0;
-      buttons.forEach((btn) => {
-        const isCurrent = btn.getAttribute('data-project-filter') === active;
-        btn.classList.toggle('is-active', isCurrent);
-        btn.setAttribute('aria-pressed', String(isCurrent));
-      });
-
-      cards.forEach((card) => {
-        const show = active === 'all' || card.getAttribute('data-project-category') === active;
-        card.hidden = !show;
-        if (show) visible += 1;
-      });
-
-      if (countEl) {
-        countEl.textContent = 'Showing ' + visible + ' of ' + cards.length + ' projects';
-      }
-
-      if (syncUrl) {
-        try {
-          const url = new URL(window.location.href);
-          if (active === 'all') url.searchParams.delete('category');
-          else url.searchParams.set('category', active);
-          window.history.replaceState(null, '', url.toString());
-        } catch (e) {}
-      }
-    }
-
-    buttons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        active = btn.getAttribute('data-project-filter') || 'all';
-        apply(true);
-      });
-    });
-
-    apply(false);
-  }
-
   /* ---- Shadowbox Diorama Subtle Parallax ---- */
   function initParallax() {
     if (reducedMotion) return;
@@ -215,7 +162,6 @@
 
   initNavbar();
   initTypewriter();
-  initProjectFilters();
   initParallax();
   initYear();
 })();
